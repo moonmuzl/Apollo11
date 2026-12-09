@@ -1,8 +1,3 @@
-"""Четыре сравнения модели Munalyot с настоящей телеметрией KSP.
-
-Участки и начальные условия относятся к конкретному полёту проекта.
-Математические ряды получаются из graphs_mathematical_model.
-"""
 from __future__ import annotations
 
 import argparse
