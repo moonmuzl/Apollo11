@@ -1,3 +1,7 @@
+"""Семь графиков фактического полёта Munalyot по Excel-журналу KSP.
+
+Скрипт не изменяет исходный Excel, не подмешивает модель и не сглаживает ряды.
+"""
 from __future__ import annotations
 
 import argparse
